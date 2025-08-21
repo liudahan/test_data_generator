@@ -1,0 +1,30 @@
+{
+  "template_name": "用户信息模板",
+  "fields": [
+    {
+      "name": "id",
+      "type": "integer",
+      "description": "用户唯一标识符"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "用户姓名"
+    },
+    {
+      "name": "email",
+      "type": "string",
+      "description": "用户邮箱地址"
+    },
+    {
+      "name": "age",
+      "type": "integer",
+      "description": "用户年龄"
+    },
+    {
+      "name": "registration_date",
+      "type": "date",
+      "description": "用户注册日期"
+    }
+  ]
+}

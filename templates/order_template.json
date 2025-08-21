@@ -1,0 +1,45 @@
+{
+  "template_name": "订单数据模板",
+  "fields": [
+    {
+      "name": "order_id",
+      "type": "string",
+      "description": "订单唯一标识符"
+    },
+    {
+      "name": "customer_name",
+      "type": "string",
+      "description": "客户姓名"
+    },
+    {
+      "name": "product_name",
+      "type": "string",
+      "description": "产品名称"
+    },
+    {
+      "name": "quantity",
+      "type": "integer",
+      "description": "产品数量"
+    },
+    {
+      "name": "unit_price",
+      "type": "float",
+      "description": "单价"
+    },
+    {
+      "name": "total_amount",
+      "type": "float",
+      "description": "订单总金额"
+    },
+    {
+      "name": "order_date",
+      "type": "date",
+      "description": "订单日期"
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "订单状态"
+    }
+  ]
+}
